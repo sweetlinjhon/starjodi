@@ -1,0 +1,59 @@
+.slide img{
+    width: 65%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 5px;
+    height: 50vh;
+    justify-content:space-evenly;
+    border-radius: 40px;
+    object-fit: cover;
+    
+    }
+    .slide h3{
+        font-size: 25px;
+        font-weight: 500px;
+        color: rgb(255, 94, 0);
+        text-align: center;
+            }
+        .slide h4{
+              font-size: 14px;
+              font-weight: 300px;
+              text-transform: capitalize;
+              text-align: center;
+            }
+          .slide  {
+            
+        width: 50%;
+        height: 100px;
+        align-items: center;
+        position: relative;
+        border: 5px solid white;
+        margin-left: auto;
+        margin-right: auto;
+        
+          }
+         .Slidecontainer{
+      
+        width: 85%;
+         height: 100%;
+        top: 0;
+        right:0%;
+        position: absolute;
+        color: black;
+        padding:10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    
+    }
+    .main h2{
+       text-align: center;
+       padding-bottom: 10px;
+       font-weight: 500px;
+       text-transform: capitalize;
+       margin-top: 45px;
+       background-color:rgba(233, 200, 14, 0.8);
+       padding-top:10px ;
+    }
+    

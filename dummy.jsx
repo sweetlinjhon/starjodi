@@ -1,0 +1,121 @@
+<div className='loginsignup'>
+    <div className="loginsignup-container">
+      <h1>Login</h1>
+      <div className="loginsignup-fields">
+  
+        <input type="email" placeholder='Email Address' />
+        <input type="password" placeholder='Password' />
+      </div>
+      <button >Continue</button>
+      <p className="loginsignup-login">Already have an account? <span>Login here</span></p>
+      <div className="loginsignup-agree">
+        <input type="checkbox" name='' id='' />
+        <p>By continuing, i agree to the terzms of use & privacy policy.</p>
+      </div>
+
+    </div>
+<br></br>
+    <div className="loginsignup-container">
+      <h1>Regiester HERE</h1>
+      <div className="loginsignup-fields">
+        <input type="text" placeholder='Your Name' />
+        <input type="email" placeholder='Email Address' />
+        <input type="password" placeholder='Password' />
+      </div>
+      <button >Continue</button>
+      <p className="loginsignup-login">Already have an account? <span>Login here</span></p>
+      <div className="loginsignup-agree">
+        <input type="checkbox" name='' id='' />
+        <p>By continuing, i agree to the terms of use & privacy policy.</p>
+      </div>
+    </div>
+  </div>
+
+
+.loginsignup{
+    width: 100%;
+    min-height: 90vh;
+    background: #e3fee9;
+    padding-top: 100px;
+}
+.loginsignup-container{
+    width: 90%;
+    max-width: 550px;
+    background: white;
+    margin: auto;
+    padding: 30px 40px;
+    box-sizing: border-box;
+}
+.loginsignup-container h1{
+    margin: 15px 0px;
+}
+.loginsignup-fields{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 20px;
+}
+.loginsignup-fields input{
+    height: 60px;
+    width: 100%;
+    padding-left: 20px;
+    border: 1px solid #c9c9c9;
+    outline: none;
+    color: #5c5c5c;
+    font-size: 18px;
+    box-sizing: border-box;
+}
+.loginsignup-container button{
+    width: 100%;
+    height: 60px;
+    color: white;
+    background: #ff4141;
+    margin-top: 30px;
+    border: none;
+    font-size: 22px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.loginsignup-login{
+    margin-top: 20px;
+    color: #5c5c5c;
+    font-size: 16px;
+    font-weight: 500;
+}
+.loginsignup-login span{
+    color: #ff4141;
+    font-weight: 600;
+}
+.loginsignup-agree{
+    display: flex;
+    align-items: center;
+    margin-top: 18px;
+    gap: 10px;
+    color: #5c5c5c;
+    font-size: 15px;
+    font-weight: 500;
+}
+@media(max-width: 600px){
+    .loginsignup-container h1{
+        font-size: 22px;
+        margin: 0px;
+    }
+    .loginsignup-container{
+        padding: 30px 20px;
+    }
+    .loginsignup-fields input{
+        padding-left: 10px;
+        font-size: 16px;
+        height: 50px;
+    }
+    .loginsignup-fields{
+        gap: 15px;
+    }
+    .loginsignup-container button{
+        height: 50px;
+        margin-top: 20px;
+        font-size: 17px;
+    }
+}
+
+

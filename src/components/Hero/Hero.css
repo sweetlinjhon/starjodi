@@ -1,0 +1,58 @@
+.hero-img{
+    background: url('../../assets/images/bg7.jpg');
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 2px ;
+display: flex;
+align-items: center;
+justify-content:start;
+}
+.bg-word{
+    color:black;
+    text-align: center;
+    max-width: 100%;
+    padding-top: 450px;
+    
+    
+    }
+    .input-box{
+    padding: 7px 5px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    
+    width: 20%;
+    border-radius: 40px;
+    border: 2px solid rgba(160, 146, 146, 0.075) 
+    
+    
+    }
+    
+    .serch-form{
+    margin-left: 150px;
+    
+    
+    }
+    .btn{
+        padding: 7px 40px;
+        margin-left: 15px;
+        border: none;
+    outline: none;
+    border-radius: 100px;
+    border: 2px solid rgba(250, 250, 250);
+    background-color: rgba(233, 203, 31, 0.800);
+    
+    }
+    .spacial{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        padding-top:7px;
+        background-color: aliceblue;
+        margin-top:7px;
+        background-color: rgba(250, 250, 250,0.50);
+        color: black;
+       height: 50px;
+       margin-top: 50px;
+        }
+    
